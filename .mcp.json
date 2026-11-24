@@ -1,0 +1,6 @@
+{
+  "navis-trial-landscape": {
+    "type": "http",
+    "url": "https://mcp.navis-bio.com/mcp"
+  }
+}

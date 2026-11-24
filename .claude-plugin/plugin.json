@@ -1,0 +1,26 @@
+{
+  "name": "navis-bio-trial-landscape",
+  "displayName": "Navis Bio Trial Landscape",
+  "version": "0.10.1",
+  "description": "Find drugs and biologics in clinical development by gene target, disease, phase or modality. Check who sponsors their trials and compare trial activity by development stage or disease. For hypothesis generation in biopharma R&D only. Do not use this plugin for medical or investment advice.",
+  "author": {
+    "name": "Navis Bio GmbH",
+    "email": "support@navis-bio.com",
+    "url": "https://navis-bio.com"
+  },
+  "homepage": "https://mcp.navis-bio.com/",
+  "repository": "https://github.com/navisbio/navis-trial-landscape-claude",
+  "license": "AGPL-3.0-only",
+  "documentationUrl": "https://mcp.navis-bio.com/",
+  "supportUrl": "https://mcp.navis-bio.com/support",
+  "privacyPolicyUrl": "https://mcp.navis-bio.com/privacy",
+  "termsOfServiceUrl": "https://mcp.navis-bio.com/terms",
+  "keywords": [
+    "clinical trials",
+    "drug development",
+    "drug pipelines",
+    "trial sponsors",
+    "FDA approvals",
+    "biopharma competitive intelligence"
+  ]
+}
