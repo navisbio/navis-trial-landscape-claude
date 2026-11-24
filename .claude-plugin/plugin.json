@@ -22,5 +22,6 @@
     "trial sponsors",
     "FDA approvals",
     "biopharma competitive intelligence"
-  ]
+  ],
+  "icon": "./assets/logo.png"
 }

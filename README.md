@@ -15,3 +15,5 @@ The plugin enables one remote MCP server at `https://mcp.navis-bio.com/mcp` and 
 [Privacy policy](https://mcp.navis-bio.com/privacy) · [Terms of use](https://mcp.navis-bio.com/terms) · [Support](https://mcp.navis-bio.com/support)
 
 The plugin files in this repository are licensed under AGPL-3.0-only. The hosted Navis Bio service and its data are governed by the linked terms.
+
+The Navis Bio logo is excluded from the AGPL license. All rights to the logo are reserved by Navis Bio GmbH.
