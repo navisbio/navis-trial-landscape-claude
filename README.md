@@ -1,10 +1,10 @@
 # Navis Bio Trial Landscape
 
-Search clinical trials and drug pipelines in Claude by gene target, disease, trial phase or drug modality. For example, find KRAS inhibitors in phase 3 lung cancer trials and see who sponsors each trial.
+Map the competitive landscape of drugs in clinical development: search clinical trials and pipelines in Claude by gene target, disease, trial phase or drug modality. For example, build a competitive landscape matrix of drugs targeting APRIL/BAFF by development stage.
 
 Look up a drug to see its targets, the diseases it has been tested in and the highest trial phase it has reached. Where Navis Bio has linked a US FDA approval to the drug, the entry shows the approved indications from the label. Compare targets or drugs in a table that counts trials, drugs or sponsors by development stage or by disease groups you define.
 
-Navis Bio uses AI to help curate data from public trial registries, including ClinicalTrials.gov. Navis Bio updates the database periodically, and the data may be inaccurate, incomplete or out of date. Programmes without a registered trial are generally missing. A study listed in two registries can count twice. The sponsor field identifies who sponsored the trial. Establishing drug ownership requires other sources, as does checking patents or loss of exclusivity. Verify findings against primary sources, such as trial registry records and FDA labels, before relying on them.
+Navis Bio uses AI to help curate data from public trial registries, including ClinicalTrials.gov. Navis Bio updates the database periodically, and the data may be inaccurate, incomplete or out of date. Programmes without a registered trial are generally missing. The sponsor field identifies who sponsored the trial. Establishing drug ownership requires other sources, as does checking patents or loss of exclusivity. Verify findings against primary sources, such as trial registry records and FDA labels, before relying on them.
 
 The read-only beta is available only in Switzerland and the United States. Biopharma R&D professionals should use it only to generate and explore hypotheses. Do not use it for medical, clinical, diagnostic, regulatory, legal or investment advice, or to make decisions about patient care or joining a clinical trial. Patients, caregivers and consumers are outside the intended audience. Navis Bio provides the beta "as is" and "as available," without warranties. Sign in with a link sent to your email address.
 
