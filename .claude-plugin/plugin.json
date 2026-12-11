@@ -23,5 +23,5 @@
     "FDA approvals",
     "biopharma competitive intelligence"
   ],
-  "icon": "./assets/logo.png"
+  "icon": "./.claude-plugin/icon.png"
 }
