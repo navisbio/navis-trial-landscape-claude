@@ -2,7 +2,7 @@
   "name": "navis-bio-trial-landscape",
   "displayName": "Navis Bio Trial Landscape",
   "version": "0.11.0",
-  "description": "Find drugs and biologics in clinical development by gene target, disease, phase or modality. Check who sponsors their trials and compare trial activity by development stage or disease. For hypothesis generation in biopharma R&D only. Do not use this plugin for medical or investment advice. The beta is available only in Switzerland and the United States. Please do not use it from the European Union, the EEA or the United Kingdom.",
+  "description": "Find drugs and biologics in clinical development by gene target, disease, phase or modality. Check who sponsors their trials and compare trial activity by development stage or disease. For hypothesis generation in biopharma R&D only. Do not use this plugin for medical or investment advice. The beta is available only in Switzerland and the United States. Please do not use it from the European Union, the rest of the EEA or the United Kingdom.",
   "author": {
     "name": "Navis Bio GmbH",
     "email": "support@navis-bio.com",
